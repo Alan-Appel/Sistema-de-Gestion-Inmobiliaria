@@ -1,0 +1,104 @@
+/* Estilos generales del cuerpo */
+body {
+    font-family: 'Poppins', sans-serif; /* Fuente profesional */
+    background: linear-gradient(135deg, #f0f2f5 0%, #e3e6e9 100%); /* Fondo con degradado suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #444;
+}
+
+/* Contenedor principal del formulario */
+.login-container {
+    background-color: #ffffff;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra más pronunciada y profesional */
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease-in-out;
+}
+
+.login-container:hover {
+    transform: translateY(-5px); /* Efecto sutil al pasar el mouse */
+}
+
+/* Estilos del formulario de inicio de sesión */
+.login-form h2 {
+    margin-bottom: 2.5rem;
+    color: #2c3e50;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* Grupo de entrada (label + input) */
+.input-group {
+    margin-bottom: 1.8rem;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.6rem;
+    color: #555;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #dcdfe6;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #333;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.08); /* Sombra interior para un efecto de profundidad */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2); /* Efecto de resplandor al enfocar */
+}
+
+/* Botón de enviar */
+.login-form button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-form button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px); /* Efecto de "presión" al hacer clic */
+}
+
+/* Enlace de 'olvidé mi contraseña' */
+.forgot-password {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.forgot-password a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
